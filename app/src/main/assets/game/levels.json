@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "levels": [
+    { "id": "europe", "name": "Europe", "continents": ["EUROPE"], "focus": [-25, 34, 46, 71] },
+    { "id": "asia", "name": "Asie", "continents": ["ASIA"], "focus": [25, -11, 147, 55] },
+    { "id": "africa", "name": "Afrique", "continents": ["AFRICA"], "focus": [-26, -36, 59, 38] },
+    { "id": "america", "name": "Amérique", "continents": ["AMERICA"], "focus": [-168, -56, -33, 72] },
+    { "id": "oceania", "name": "Océanie", "continents": ["OCEANIA"], "focus": [110, -48, 212, 22] },
+    { "id": "world", "name": "Monde entier" }
+  ]
+}

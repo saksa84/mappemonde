@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paramètres : curseurs : dessin original, teinté par l'application. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="96dp" android:height="96dp" android:viewportWidth="96" android:viewportHeight="96">
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M12,24H84M12,48H84M12,72H84" />
+    <path android:fillColor="#FFFFFF" android:pathData="M52,24a10,10 0,1 1,20 0a10,10 0,1 1,-20 0M22,48a10,10 0,1 1,20 0a10,10 0,1 1,-20 0M46,72a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+</vector>

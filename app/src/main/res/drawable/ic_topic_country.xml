@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pays : globe et repère : dessin original, teinté par l'application. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="96dp" android:height="96dp" android:viewportWidth="96" android:viewportHeight="96">
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="4.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M66,28A33,33 0,1 0,73 51" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M40,21C24,38 24,66 41,84C49,75 54,66 55,56M11,40H42M12,66H69" />
+    <path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M70,4C58,4 49,13 49,25C49,40 70,58 70,58C70,58 91,40 91,25C91,13 82,4 70,4zM70,17a8,8 0,1 1,0 16a8,8 0,1 1,0 -16z" />
+</vector>

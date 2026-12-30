@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Capitales : monument à colonnes sous une étoile : dessin original, teinté par l'application. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="96dp" android:height="96dp" android:viewportWidth="96" android:viewportHeight="96">
+    <path android:fillColor="#FFFFFF" android:pathData="M48.0,3.0L50.7,10.3L58.5,10.6L52.4,15.4L54.5,22.9L48.0,18.6L41.5,22.9L43.6,15.4L37.5,10.6L45.3,10.3z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M48,28L86,46V51H10V46z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M17,55h9v20h-9z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M35.2,55h9v20h-9z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M53.4,55h9v20h-9z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M70,55h9v20h-9z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M12,78h72v5h-72zM7,85h82v6h-82z" />
+</vector>

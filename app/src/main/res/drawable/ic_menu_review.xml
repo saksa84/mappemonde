@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Erreurs à revoir : flèche de retour et croix : dessin original, teinté par l'application. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="96dp" android:height="96dp" android:viewportWidth="96" android:viewportHeight="96">
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M22,30A34,34 0,1 1,14,52" />
+    <path android:fillColor="#FFFFFF" android:pathData="M10,16L16,42L38,28z" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="6" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M37,39L59,61M59,39L37,61" />
+</vector>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Statistiques : trois barres sur un axe : dessin original, teinté par l'application. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="96dp" android:height="96dp" android:viewportWidth="96" android:viewportHeight="96">
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="6" android:strokeLineCap="round" android:pathData="M12,84L84,84" />
+    <path android:fillColor="#FFFFFF" android:pathData="M18,50h14v26h-14zM41,18h14v58h-14zM64,36h14v40h-14z" />
+</vector>

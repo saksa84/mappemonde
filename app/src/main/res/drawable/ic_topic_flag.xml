@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drapeaux : deux drapeaux croisés : dessin original, teinté par l'application. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="96dp" android:height="96dp" android:viewportWidth="96" android:viewportHeight="96">
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="4.5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M30,90L66,10M66,90L30,10" />
+    <path android:fillColor="#FFFFFF" android:pathData="M68,9C76,4 84,12 93,8L83,38C75,42 66,34 56,39z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M28,9C20,4 12,12 3,8L13,38C21,42 30,34 40,39z" />
+</vector>

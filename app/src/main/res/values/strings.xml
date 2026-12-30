@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mappemonde</string>
+    <string name="home_subtitle">Que veux-tu réviser ?</string>
+    <string name="topic_country">Pays</string>
+    <string name="topic_capital">Capitales</string>
+    <string name="topic_flag">Drapeaux</string>
+    <string name="level_count">%1$d pays</string>
+    <string name="level_best">%1$d/%2$d · %3$s</string>
+    <string name="review">Mes erreurs</string>
+    <string name="stats">Statistiques</string>
+    <string name="stats_subtitle">Erreurs et taux de réussite</string>
+    <string name="stats_never">Pas encore joué</string>
+    <plurals name="stats_misses">
+        <item quantity="one">%1$d erreur</item>
+        <item quantity="other">%1$d erreurs</item>
+    </plurals>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d erreur sur %2$d réponses</item>
+        <item quantity="other">%1$d erreurs sur %2$d réponses</item>
+    </plurals>
+    <string name="stats_level_title">%1$s · %2$s</string>
+    <string name="stats_missed">Raté : %1$d</string>
+    <string name="stats_found">Trouvé : %1$d</string>
+    <string name="stats_rule">Trouvé %1$d fois de suite, un pays sort de cette liste.</string>
+    <string name="stats_train">S\'entraîner (%1$d)</string>
+    <string name="stats_empty">Aucune erreur à revoir ici, bravo !</string>
+    <string name="stats_empty_never">Joue une partie : tes erreurs les plus fréquentes apparaîtront ici.</string>
+    <string name="settings">Paramètres</string>
+    <string name="back">Retour</string>
+    <string name="loading_error">Impossible de charger la carte : %1$s</string>
+    <string name="prompt">Trouver : %1$s</string>
+    <string name="prompt_capital">capitale</string>
+    <string name="prompt_flag">Trouver ce drapeau · %1$s</string>
+    <string name="flag_description">Drapeau à reconnaître</string>
+    <string name="confirm">CONFIRMER</string>
+    <string name="next">SUIVANT</string>
+    <string name="see_result">RÉSULTATS</string>
+    <string name="correct">Correct !</string>
+    <string name="wrong">Faux ! Pays touché : %1$s</string>
+    <string name="card_capital">Capitale : %1$s</string>
+    <string name="overview">Vue d\'ensemble</string>
+    <string name="percent">%1$d %%</string>
+    <string name="result_score">%1$d sur %2$d en %3$s</string>
+    <string name="result_record">Nouveau record !</string>
+    <string name="result_mistakes">Erreurs</string>
+    <string name="result_perfect">Aucune erreur, bravo !</string>
+    <string name="result_touched">Touché : %1$s</string>
+    <string name="replay_mistakes">Rejouer les erreurs (%1$d)</string>
+    <string name="replay">Rejouer</string>
+    <string name="quit_title">Quitter la partie ?</string>
+    <string name="quit_message">Aucune question jouée pour l\'instant.</string>
+    <plurals name="quit_message_played">
+        <item quantity="one">Tu verras le résultat de la question déjà jouée. Le record ne change pas.</item>
+        <item quantity="other">Tu verras le résultat des %1$d questions déjà jouées, avec tes erreurs à rejouer. Le record ne change pas.</item>
+    </plurals>
+    <string name="quit_confirm">Quitter</string>
+    <string name="quit_stay">Continuer</string>
+    <string name="sounds">Sons de réponse</string>
+    <string name="reset">Effacer ma progression</string>
+    <string name="reset_message">Les records et les statistiques d\'erreurs seront supprimés.</string>
+    <string name="reset_confirm">Effacer</string>
+    <string name="cancel">Annuler</string>
+    <string name="about_title">À propos</string>
+    <string name="about_text">Mappemonde %1$s. Jeu personnel, original, sans publicité ni achat, qui fonctionne hors ligne. Réalisé avec une IA générative (Claude Code).</string>
+    <string name="about_choices">197 pays : les 193 membres de l\'ONU, le Vatican, la Palestine, Taïwan et le Kosovo. Les continents suivent le classement géographique de l\'ONU : la Russie est en Europe ; la Turquie, Chypre et le Caucase sont en Asie. Les frontières affichées ne sont pas une prise de position.</string>
+    <string name="about_sources">Carte et villes : Natural Earth 5.1.2 (domaine public), simplifiée et adaptée. Drapeaux : hampusborgos/country-flags (domaine public).</string>
+    <string name="continent_europe">Europe</string>
+    <string name="continent_asia">Asie</string>
+    <string name="continent_africa">Afrique</string>
+    <string name="continent_america">Amérique</string>
+    <string name="continent_oceania">Océanie</string>
+    <string name="mode_find">Trouver sur la carte</string>
+    <string name="points">Points : %1$d</string>
+    <string name="round">Tour : %1$d / %2$d</string>
+    <string name="result_title">Résultat</string>
+</resources>
